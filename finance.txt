@@ -1,0 +1,9 @@
+Emma, Moore, 987-65-4321, Fair, 643752.88, Sacramento, CA
+Michael, Davis, 456-78-9012, Excellent, 548179.01, Chicago, IL
+Sophia, Brown, 789-01-2345, Good, 286127.69, Houston, TX
+James, Wilson, 234-56-7890, Poor, 734628.43, Phoenix, AZ
+Olivia, Johnson, 567-89-0123, Good, 255434.77, Philadelphia, PA
+William, Miller, 890-12-3456, Fair, 805260.27, San Antonio, TX
+Ava, Moore, 901-23-4567, Good, 233780.59, San Diego, CA
+Alexander, Jones, 345-67-8901, Excellent, 876596.11, Chicago, IL
+Isabella, Johnson, 678-90-1234, Fair, 138204.91, New York, NY
